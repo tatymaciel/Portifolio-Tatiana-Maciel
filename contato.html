@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contato - Tatiana Maciel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="fade-in">
+
+  <header class="topo">
+    <img src="Foto Perfil.jpg" alt="Foto de perfil de Tatiana" class="perfil">
+    <div>
+      <h1>Entre em Contato</h1>
+      <p>Fale comigo, terei prazer em responder 💌</p>
+    </div>
+    <button id="darkModeToggle">🌙</button>
+  </header>
+
+  <nav class="menu">
+    <ul>
+      <li><a href="index.html">Início</a></li>
+      <li><a href="sobre.html">Sobre</a></li>
+      <li><a href="projetos.html">Projetos</a></li>
+      <li><a href="contato.html" class="ativo">Contato</a></li>
+    </ul>
+  </nav>
+
+  <section class="conteudo revelar">
+    <h2>Envie uma mensagem</h2>
+    <form action="mailto:tatymacielprojetos@gmail.com" method="POST" enctype="text/plain" class="formulario">
+      <label for="nome">Nome:</label>
+      <input type="text" id="nome" name="Nome" required>
+
+      <label for="email">E-mail:</label>
+      <input type="email" id="email" name="Email" required>
+
+      <label for="mensagem">Mensagem:</label>
+      <textarea id="mensagem" name="Mensagem" rows="5" required></textarea>
+
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 - Tatiana Maciel</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
